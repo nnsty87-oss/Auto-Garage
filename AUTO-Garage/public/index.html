@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUTO Garage</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <form id="loginForm" class="login-card">
+    <div class="brand-mark">⚙</div><div class="eyebrow">SERVICE MANAGEMENT</div>
+    <h1>AUTO <span>Garage</span></h1><p>Autentificare în panoul de service</p>
+    <label>Email<input name="email" type="email" required placeholder="email@exemplu.ro" autocomplete="username"></label>
+    <label>Parolă<input name="password" type="password" required placeholder="Parola contului" autocomplete="current-password"></label>
+    <button class="primary wide">Intră în cont</button><div id="loginError" class="error"></div>
+  </form>
+</div>
+<div id="app" class="app hidden">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark small">⚙</div><div><b>AUTO Garage</b><small>SERVICE PANEL</small></div></div>
+    <div class="nav-label">MENIU PRINCIPAL</div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button>
+      <button class="nav-item" data-page="customers">♙ <span>Clienți</span></button>
+      <button class="nav-item" data-page="vehicles">🚘 <span>Mașini</span></button>
+      <button class="nav-item" data-page="repairs">🔧 <span>Reparații</span></button>
+      <button class="nav-item" data-page="appointments">▣ <span>Programări</span></button>
+      <button class="nav-item" data-page="parts">▤ <span>Piese & stoc</span></button>
+      <button class="nav-item" data-page="invoices">▧ <span>Facturi</span></button>
+      <button class="nav-item admin-only hidden" data-page="users">♧ <span>Utilizatori</span></button>
+      <button class="nav-item admin-only hidden" data-page="logs">☷ <span>Jurnal activitate</span></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="online-dot"></div> Sistem funcțional</div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">PANOU DE CONTROL</div><h2 id="pageTitle">Dashboard</h2></div>
+      <div class="user-area"><div class="avatar">AG</div><div><b id="userName">Utilizator</b><small id="userRole">Membru</small></div><button id="logout" class="logout">Ieșire ↗</button></div>
+    </header>
+    <section id="content" class="content"></section>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
